@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules/
+dist/
+.DS_Store
+*.key
+*.pem
+web_proje.docx
